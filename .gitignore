@@ -1,0 +1,27 @@
+# Environment
+.env
+env
+
+# Dependencies
+/vendor/
+
+# Writable
+/writable/cache/*
+!/writable/cache/index.html
+/writable/logs/*
+!/writable/logs/index.html
+/writable/session/*
+!/writable/session/index.html
+/writable/uploads/*
+!/writable/uploads/index.html
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+
+# PHPUnit
+.phpunit.result.cache
+coverage/
